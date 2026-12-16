@@ -1,1 +1,105 @@
-  
+/* Бесконечное движение текста */
+
+@keyframes ticker_move {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+/* Покадровая анимация */
+
+@keyframes frog-frames {
+  0% {
+    width: 109px;
+    background-position: -3px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  16.66% {
+    width: 158px;
+    background-position: -161px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  33.33% {
+    width: 165px;
+    background-position: -358px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  50% {
+    width: 168px;
+    background-position: -604px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  66.66% {
+    width: 183px;
+    background-position: -858px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  83.33% {
+    width: 109px;
+    background-position: -1099px 0;
+    animation-timing-function: steps(1, end);
+  }
+
+  100% {
+    width: 109px;
+    background-position: -3px 0;
+  }
+}
+
+/* Бег через весь экран */
+
+@keyframes frog-run {
+  0% {
+    left: -183px;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+/* Прыжок */
+
+@keyframes frog-jump {
+  0%,
+  40% {
+    transform: translateY(0);
+  }
+
+  46% {
+    transform: translateY(-35px);
+  }
+
+  52% {
+    transform: translateY(-45px);
+  }
+
+  58%,
+  100% {
+    transform: translateY(0);
+  }
+}
+
+/* Запуск */
+
+.sprite {
+  animation: frog-frames 1.2s infinite;
+}
+
+.frog {
+  animation:
+    frog-run 8s linear infinite,
+    frog-jump 8s linear infinite;
+}
+.sprite:hover,
+.frog:hover {
+  animation-play-state: paused;
+}
