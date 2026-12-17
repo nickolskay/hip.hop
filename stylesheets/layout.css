@@ -376,10 +376,6 @@ body {
   background-position: 0 0;
 }
 
-.frog_pole:hover {
-  animation-play-state: paused;
-}
-
 /* ========================= */
 /* БЛОК С КАРТАМИ            */
 /* ========================= */
