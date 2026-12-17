@@ -103,3 +103,16 @@
 .frog:hover {
   animation-play-state: paused;
 }
+
+@keyframes frog-pole {
+  0% {
+    background-position-x: 0;
+  }
+  100% {
+    background-position-x: 116.667%;
+  }
+}
+
+.frog_pole {
+  animation: frog-pole 2.9s infinite steps(7);
+}

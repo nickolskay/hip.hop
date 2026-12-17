@@ -1,0 +1,37 @@
+@media screen and (max-width: 600px) {
+  .chess_section {
+    grid-template-columns: 1fr;
+  }
+}
+/* ========================= */
+/* АДАПТИВ ПОЛЯ И КАРТ       */
+/* ========================= */
+
+@media screen and (max-width: 600px) {
+  .frog_pole_section,
+  .cards_section {
+    width: 100%;
+    float: none;
+    height: 400px;
+  }
+
+  .cards_section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    padding: 1rem;
+    box-sizing: border-box;
+  }
+
+  .card {
+    position: relative;
+    width: 28%; /* ← три карты занимают почти всю ширину */
+    height: auto; /* ← убираем фиксированную высоту */
+    aspect-ratio: 140 / 220; /* ← сохраняем пропорции карты */
+    left: auto;
+    right: auto;
+    top: auto;
+    transform: none;
+  }
+}

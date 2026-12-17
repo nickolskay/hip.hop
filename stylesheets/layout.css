@@ -19,7 +19,7 @@ body {
 
 .first_block {
   position: relative;
-  width: 96%;
+  width: 100%;
   margin: auto;
   padding-top: 0;
   overflow: hidden;
@@ -352,6 +352,109 @@ body {
   height: 49%;
 }
 
+/* ========================= */
+/* БЛОК С ПРЫГАЮЩЕЙ ЛЯГУШКОЙ */
+/* ========================= */
+
+.frog_pole_section {
+  position: relative;
+  width: 50%;
+  height: 600px;
+  margin: 0;
+  padding: 0;
+  float: left;
+  background-color: #faff9c;
+  overflow: hidden;
+}
+
+.frog_pole {
+  width: 100%;
+  height: 100%;
+  background-image: url("../images/pole.png");
+  background-repeat: no-repeat;
+  background-size: 700% 100%;
+  background-position: 0 0;
+}
+
+.frog_pole:hover {
+  animation-play-state: paused;
+}
+
+/* ========================= */
+/* БЛОК С КАРТАМИ            */
+/* ========================= */
+
+.cards_section {
+  position: relative;
+  width: 50%;
+  height: 600px;
+  margin: 0;
+  padding: 0;
+  float: right;
+  background-color: #d4f0f0;
+  overflow: hidden;
+}
+
+/* Clearfix чтобы следующий блок не наехал */
+.cards_section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Общая карта — розовый фон */
+.card {
+  position: absolute;
+  width: 180px;
+  height: 280px;
+  background-color: #f36b9b;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.card img {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  transition: opacity 0.3s ease;
+}
+
+/* По умолчанию — рубашка скрыта */
+.card_hover {
+  opacity: 0;
+}
+
+/* При наведении — показываем рубашку */
+.card:hover .card_front {
+  opacity: 0;
+}
+
+.card:hover .card_hover {
+  opacity: 1;
+}
+
+/* Расположение карт как в макете */
+.card_7 {
+  left: 6%;
+  top: 8%;
+}
+
+.card_10 {
+  right: 6%;
+  top: 8%;
+}
+
+.card_back {
+  left: 50%;
+  top: 28%;
+  transform: translateX(-50%);
+  width: 160px;
+  height: 250px;
+}
 /* Подвал */
 
 .footer {
